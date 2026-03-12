@@ -1,5 +1,8 @@
 # Popsicle Stick Truss Bridge
 
+**Project Type:** Structural Design / Team Project  
+**Course:** Intro to Engineering  
+
 This project involved designing, constructing, and testing a lightweight bridge made from popsicle sticks and hot glue. The objective was to maximize structural strength while spanning approximately **50 cm**.
 
 The final design combined **arched geometry** with **triangular truss members** to improve stiffness and distribute load more efficiently across the span. The bridge was then tested by gradually increasing the applied load until structural failure occurred, allowing evaluation of the design’s strengths and weaknesses.
@@ -9,7 +12,7 @@ The final design combined **arched geometry** with **triangular truss members** 
 ## Final Bridge Overview
 
 <p align="center">
-<img width="600" src="https://github.com/user-attachments/assets/757741e1-f6a6-496c-8e29-9f06b5a56822">
+  <img width="600" src="https://github.com/user-attachments/assets/757741e1-f6a6-496c-8e29-9f06b5a56822">
 </p>
 
 This image shows the completed bridge structure and overall geometry before testing.
@@ -31,7 +34,7 @@ Together, these features created a lightweight structure capable of supporting l
 ### Design Reference
 
 <p align="center">
-<img width="450" src="https://github.com/user-attachments/assets/94fead6c-e8ec-4b3d-9e59-f58b181efb5a">
+  <img width="450" src="https://github.com/user-attachments/assets/94fead6c-e8ec-4b3d-9e59-f58b181efb5a">
 </p>
 
 ---
@@ -68,8 +71,8 @@ Additional glue and support sticks were applied at key joints to increase stiffn
 ## Completed Structure
 
 <p align="center">
-<img width="400" src="https://github.com/user-attachments/assets/9504a142-4e4b-4b46-be73-2976458e9533">
-<img width="400" src="https://github.com/user-attachments/assets/9af50eff-d7d2-4386-bcd6-5ab7bd2bde2e">
+  <img width="400" src="https://github.com/user-attachments/assets/9504a142-4e4b-4b46-be73-2976458e9533">
+  <img width="400" src="https://github.com/user-attachments/assets/9af50eff-d7d2-4386-bcd6-5ab7bd2bde2e">
 </p>
 
 ---
@@ -83,8 +86,8 @@ Weight was added in small increments until structural failure occurred. This pro
 ### Load Testing
 
 <p align="center">
-<img width="400" src="https://github.com/user-attachments/assets/5db5de23-eb74-48bd-9752-6c3e50508ef9">
-<img width="400" src="https://github.com/user-attachments/assets/74be3226-80c3-4a8c-9b49-d9db41e18845">
+  <img width="400" src="https://github.com/user-attachments/assets/5db5de23-eb74-48bd-9752-6c3e50508ef9">
+  <img width="400" src="https://github.com/user-attachments/assets/74be3226-80c3-4a8c-9b49-d9db41e18845">
 </p>
 
 ---
@@ -94,8 +97,8 @@ Weight was added in small increments until structural failure occurred. This pro
 These images show the bridge after failure occurred during testing.
 
 <p align="center">
-<img width="400" src="https://github.com/user-attachments/assets/4532a0ce-92e7-4b55-acc4-09451bdce4ec">
-<img width="400" src="https://github.com/user-attachments/assets/44804dd3-724f-4727-86d4-a5a3c237d72d">
+  <img width="400" src="https://github.com/user-attachments/assets/4532a0ce-92e7-4b55-acc4-09451bdce4ec">
+  <img width="400" src="https://github.com/user-attachments/assets/44804dd3-724f-4727-86d4-a5a3c237d72d">
 </p>
 
 The failure revealed several structural limitations.
@@ -125,9 +128,25 @@ Based on testing observations, several improvements could strengthen future desi
 
 ---
 
+## Team Collaboration
+
+This project was completed as part of a small engineering team. Team members collaborated on design planning, structural layout, and construction of the bridge.
+
+Responsibilities were shared across the team, including:
+
+- proposing and evaluating structural design ideas  
+- constructing the arch and truss members  
+- reinforcing joints and assembling the bridge  
+- conducting load testing and observing failure behavior  
+
+The collaborative design process allowed multiple ideas to be evaluated before finalizing the arch-truss bridge structure.
+
+---
+
 ## Engineering Concepts Demonstrated
 
 - truss load distribution  
 - arch compression behavior  
 - structural symmetry  
-- load testing and failure analysis
+- load testing and failure analysis  
+- teamwork in collaborative design and testing  
